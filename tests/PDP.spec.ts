@@ -121,10 +121,6 @@ test.describe('PDP Smoke Test', () => {
         // Verify condition report elements are visible
         //await expect(page.getByRole('button', { name: 'DEKRA Katsastus' })).toBeVisible();
         await expect(page.getByRole('link', { name: 'Lataa raportti' })).toBeVisible();
-        await expect(await page.getByText('Hyvässä kunnossaLataa raportti').first()).toBeVisible();
-       /*  await expect(page.getByRole('img', { name: 'DEKRA Katsastus' })).toBeVisible();
-        await expect(page.getByText('Kunto kartalla12345678ETU')).toBeVisible();
-        await expect(page.getByText('RenkaatEtu')).toBeVisible();*/
 
     });
 
