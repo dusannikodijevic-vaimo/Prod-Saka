@@ -10,7 +10,7 @@ import { VerifyBreadcrumbs } from '../Fixture/VerifyBreadcrumbs.fixture';
 
 test.describe('PDP Smoke Test', () => {
     test.beforeEach(async ({ page }) => {
-        await page.goto('https://saka.fi/fi/vaihtoauto/porsche-panamera-391305');
+        await page.goto('https://saka.fi/fi/vaihtoauto/porsche-panamera-379566');
 
         //await AcceptCookie(page);
     });
