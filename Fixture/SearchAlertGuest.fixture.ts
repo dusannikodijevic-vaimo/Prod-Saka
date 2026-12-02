@@ -8,6 +8,7 @@ export async function SearchAlertGuest(
     await expect(page.getByRole('button', { name: 'Luo hakuvahti' })).toBeVisible();
 
     // Click on "Create search alert" button
+    await page.waitForTimeout(2000);
     await page.getByRole('button', { name: 'Luo hakuvahti' }).click();
 
     // Verify that the login page is displayed

@@ -14,6 +14,8 @@ test.describe('PLP Smoke test ', () => {
     test.beforeEach(async ({ page }) => {
         await page.goto('https://saka.fi/fi');
 
+        //close promo banner
+        await page.getByRole('button', { name: 'Sulje' }).click();
         //await AcceptCookie(page);
 
     });
